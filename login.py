@@ -1,6 +1,6 @@
 
 import requests
-https://www.facebook.com/share/1CB96HnoAL/
+#https://www.facebook.com/share/1CB96HnoAL/
 print("--- FB LOGIN TOOL ---")
 user = input("Email or Phone: ")
 pas = input("Password: ")
